@@ -1,0 +1,108 @@
+[1,1] palavra reservada: program
+[1,9] identificador: P
+[2,1] palavra reservada: class
+[2,7] identificador: Teste
+[2,13] simbolo: {
+[3,1] identificador: int
+[3,5] identificador: v1
+[3,7] simbolo: ;
+[4,1] identificador: float
+[4,7] identificador: v2
+[4,9] simbolo: ;
+[5,1] identificador: char
+[5,6] identificador: c
+[5,7] simbolo: ;
+[6,1] simbolo: }
+[11,1] simbolo: {
+[12,1] palavra reservada: void
+[12,6] identificador: main
+[12,10] simbolo: (
+[12,11] simbolo: )
+[13,1] simbolo: {
+[14,1] identificador: Teste
+[14,7] identificador: t
+[14,9] simbolo: =
+[14,11] palavra reservada: new
+[14,15] identificador: Teste
+[14,20] simbolo: ;
+[15,1] identificador: t
+[15,2] simbolo: .
+[15,3] identificador: v1
+[15,6] simbolo: =
+[15,8] numero inteiro: 123
+[15,11] simbolo: ;
+[16,1] identificador: t
+[16,2] simbolo: .
+[16,3] identificador: v2
+[16,6] simbolo: =
+[16,8] numero real: 4.56
+[16,12] simbolo: ;
+[17,1] identificador: t
+[17,2] simbolo: .
+[17,3] identificador: c
+[17,5] simbolo: =
+[17,7] constante caractere: 'a'
+[17,10] simbolo: ;
+[18,1] palavra reservada: print
+[18,6] simbolo: (
+[18,7] identificador: t
+[18,8] simbolo: .
+[18,9] identificador: v1
+[18,11] simbolo: ,
+[18,13] numero inteiro: 5
+[18,14] simbolo: )
+[18,15] simbolo: ;
+[19,1] palavra reservada: print
+[19,6] simbolo: (
+[19,7] identificador: t
+[19,8] simbolo: .
+[19,9] identificador: v2
+[19,11] simbolo: ,
+[19,13] numero hexadecimal: 0x10
+[19,17] simbolo: )
+[19,18] simbolo: ;
+[20,1] palavra reservada: if
+[20,4] simbolo: (
+[20,5] identificador: t
+[20,6] simbolo: .
+[20,7] identificador: v1
+[20,10] simbolo: >=
+[20,13] numero inteiro: 100
+[20,16] simbolo: )
+[20,18] identificador: t
+[20,19] simbolo: .
+[20,20] identificador: v1
+[20,23] simbolo: =
+[20,25] identificador: t
+[20,26] simbolo: .
+[20,27] identificador: v1
+[20,30] simbolo: -
+[20,32] numero inteiro: 1
+[20,33] simbolo: ;
+[21,1] palavra reservada: while
+[21,7] simbolo: (
+[21,8] identificador: t
+[21,9] simbolo: .
+[21,10] identificador: v1
+[21,13] simbolo: !=
+[21,16] numero inteiro: 0
+[21,17] simbolo: )
+[21,19] identificador: t
+[21,20] simbolo: .
+[21,21] identificador: v1
+[21,24] simbolo: =
+[21,26] identificador: t
+[21,27] simbolo: .
+[21,28] identificador: v1
+[21,31] simbolo: -
+[21,33] numero inteiro: 1
+[21,34] simbolo: ;
+[22,1] palavra reservada: read
+[22,5] simbolo: (
+[22,6] identificador: t
+[22,7] simbolo: .
+[22,8] identificador: v1
+[22,10] simbolo: )
+[22,11] simbolo: ;
+[23,1] simbolo: }
+[24,1] simbolo: }
